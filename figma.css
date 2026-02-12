@@ -220,6 +220,7 @@ a{
     justify-content: space-around;
     max-width: 1168px;
     width: 100%;
+    flex-wrap: wrap;
 }
 .questions-cards{
     display: flex;
@@ -291,6 +292,7 @@ a{
     width: 100%;
     display: flex;
     justify-content: space-around;
+    flex-wrap: wrap;
 }
 .clients-imgs{
     max-width: 128px;
@@ -345,6 +347,7 @@ a{
     width: 100%;
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
 }
 .feature-imgs{
     max-width: 379px;
@@ -377,9 +380,9 @@ a{
 .teams-names__wrapper{
     max-width: 773px;
     width: 100%;
-    min-height: 392px;
     display: flex;
     justify-content: space-around;
+    flex-wrap: wrap;
 }
 .teams-block{
     display: flex;
@@ -464,6 +467,9 @@ a{
     line-height: 20px;
     color: #645C55;
 }
+#header-bar{
+    display: none;
+}
 .footer-imgs__wrapper{
     max-width: 112px;
     width: 100%;
@@ -508,6 +514,19 @@ a{
     .home-img__wrapper > img{
         min-height: 300px;
     }
+    .header-link__wrapper{
+        display: none;
+    }
+    .header__wrapper{
+        display: flex;
+        justify-content: center;
+        position: relative;
+    }
+    #header-bar{
+        display: block;
+        position: absolute;
+        left: 15px;
+    }
 }
 @media screen and (max-width: 670px) {
     .home-text__block1{
@@ -518,10 +537,186 @@ a{
     .home-btn{
         margin-top: 20px;
     }
+    .questions__wrapper{
+        padding: 30px 0;
+    }
 }
 @media screen and (max-width: 565px) {
     .home-text__block1{
         display: flex;
         flex-direction: column;
+        text-align: center;
+    }
+    .home__title__wrapper{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+@media screen and  (max-width: 815px) {
+    .ourfirm-content__wrapper{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 25px;
+        min-height: 500px;
+    }
+    .ourfirm-text__investor__wrapper{
+        margin-top: 20px;
+    }
+    .questions-cards{
+        max-width: 300px;
+    }
+}
+@media screen and (max-width: 420px) {
+    .responsive__vanisher{
+        display: none;
+    }
+    .ourfirm-text__wrapper{
+        min-height: 500px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .ourfirm-content__wrapper{
+        min-height: 560px;
+    }
+    .responsive__smaller{
+        font-size: 30px;
+    }
+    .teams-content__wrapper{
+        padding: 30px 10px;
+    }
+}
+@media screen and (max-width: 300px) {
+    .responsive__vanisher2{
+        display: none;
+    }
+    .ourfirm-text__wrapper{
+        min-height: 350px;
+    }
+    .ourfirm-content__wrapper{
+        min-height: 450px;
+    }
+    #header-bar{
+        left: 5px;
+    }
+}
+@media screen and (max-width: 1155px) {
+    .questions__wrapper{
+        min-height: 800px;
+    }
+    .questions-content__wrapper{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        min-height: 640px;
+    }
+    .future__reponsive__bigger{
+        max-width: 460px;
+    }
+    .feature-imgs__wrapper{
+        min-height: 960px;
+    }
+    .footer__wrapper{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .footer-text__wrapper{
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer-imgs__wrapper{
+        min-height: 55px;
+    }
+}
+@media screen and (max-width: 310px) {
+    .responsive__smaller{
+        font-size: 25px;
+    }
+    .clents-imgs__block{
+        height: 150px;
+    }
+}
+@media screen and (max-width: 1280px) {
+    .clients__wrapper{
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+        min-height: 500px;
+    }
+    .clients__text__wrapper{
+        text-align: center;
+    }
+    .clients__responsive{
+        min-height: 500px;
+    }
+}
+@media screen and (max-width: 360px) {
+    .clients__wrapper{
+        padding: 10px 20px;
+    }
+    .questions-cards__text{
+        max-width: 294px;
+        width: 100%;
+    }
+}
+@media screen and (max-width: 1270px) {
+    .feature-content__wrapper{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .feature__title__wrapper{
+        text-align: center;
+    }
+    .feature-imgs__wrapper{
+        align-items: center;
+        justify-content: space-around;
+        align-content: space-between;
+    }
+    .future__responsive-btn{
+        margin-top: 30px;
+    }
+    .teams-content__wrapper{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .teams-text__wrapper{
+        text-align: center;
+    }
+    .newproject__wrapper{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .newproject-text__wrapper{
+        text-align: center;
+    }
+    .newproject__responsive-btn{
+        margin-top: 30px;
+    }
+}
+@media screen and (max-width: 255px) {
+    .responsive__title-smaller{
+        font-size: 30px;
+    }
+    .responsive__tiny-smaller{
+        font-size: 10px;
+    }
+}
+@media screen and (max-width: 350px) {
+    .newproject__responsive-title{
+        font-size: 30px;
+    }
+}
+@media screen and (max-width: 210px) {
+    .newproject__responsive-title{
+        font-size: 24px;
     }
 }

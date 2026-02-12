@@ -7,12 +7,14 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <title>Document</title>
 </head>
 <body>
     <header>
         <div class="header__container">
             <div class="header__wrapper">
+                <i class="fa-solid fa-bars-staggered" id="header-bar"></i>
                 <div class="header-img__wrapper">
                     <img src="IMAGE.svg" alt="">
                 </div>
@@ -35,8 +37,8 @@
                 <div class="home__wrapper">
                     <div class="home__title__wrapper">
                         <div class="home-text__block1">
-                            <p class="tiny-text__title" style="color: #645C55;">Wishbone+Partners</p>
-                            <h1 class="home__title" style="color: #1B1A1A;">The home of beautiful architecture.</h1>
+                            <p class="tiny-text__title responsive__tiny-smaller" style="color: #645C55;">Wishbone+Partners</p>
+                            <h1 class="home__title responsive__title-smaller" style="color: #1B1A1A;">The home of beautiful architecture.</h1>
                         </div>
                         <div class="home-text__block2">
                             <p class="primary-text_content" style="color: #403E3B;">We are an architecture firm with a focus on beautiful but functional design. At its heart, we believe design is about usability and accessibility — these are the guiding principles for our work. Read more about our previous projects, our process and our team below.</p>
@@ -57,8 +59,8 @@
                         </div>
                         <div class="ourfirm-text__wrapper">
                             <p class="primary-text_content">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra ornare, eros dolor interdum nulla, ut commodo diam libero vitae erat. Aenean faucibus nibh et justo cursus id rutrum lorem imperdiet. Nunc ut sem vitae risus tristique posuere.</p>
-                            <p class="primary-text_content">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra ornare, eros dolor interdum nulla, ut commodo diam libero vitae erat. Aenean faucibus nibh et justo cursus id rutrum lorem imperdiet. Nunc ut sem vitae risus tristique posuere.</p>
-                            <p class="primary-text_content">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra ornare, eros dolor interdum nulla, ut commodo diam libero vitae erat. Aenean faucibus nibh et justo cursus id rutrum lorem imperdiet. Nunc ut sem vitae risus tristique posuere.</p>
+                            <p class="primary-text_content responsive__vanisher2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra ornare, eros dolor interdum nulla, ut commodo diam libero vitae erat. Aenean faucibus nibh et justo cursus id rutrum lorem imperdiet. Nunc ut sem vitae risus tristique posuere.</p>
+                            <p class="primary-text_content responsive__vanisher">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra ornare, eros dolor interdum nulla, ut commodo diam libero vitae erat. Aenean faucibus nibh et justo cursus id rutrum lorem imperdiet. Nunc ut sem vitae risus tristique posuere.</p>
                             <div class="ourfirm-text__investor__wrapper">
                                 <div><img src="ourfirm-imgtrue.svg" alt=""></div>
                                 <div>
@@ -85,7 +87,7 @@
                 <div class="questions-content__wrapper">
                     <div class="questions-title__wrapper">
                         <p class="tiny-text__title">Our process</p>
-                        <h1 class="primary-bigger__title" style="color: #1B1A1A;">How we do what we do.</h1>
+                        <h1 class="primary-bigger__title responsive__smaller" style="color: #1B1A1A;">How we do what we do.</h1>
                     </div>
                     <div class="questions-cards__wrapper">
                         <div class="questions-cards">
@@ -118,7 +120,7 @@
             </div>
         </section>
         <section class="clients" id="clients">
-            <div class="container--more-smaller">
+            <div class="container--more-smaller clients__responsive">
                 <div class="clients__wrapper">
                     <div class="clients__text__wrapper">
                         <p class="tiny-text__title" style="color: #ECE7E4;">prior clients</p>
@@ -156,11 +158,11 @@
                         <p class="feature__text">Some of the latest and greatest projects from us here at Wishbone+Partners.</p>
                     </div>
                     <div class="feature-imgs__wrapper">
-                        <img class="feature-imgs" src="feature-img1.svg" alt="">
-                        <img class="feature-imgs" src="feature-img2.svg" alt="">
-                        <img class="feature-imgs" src="feature-img3.svg" alt="">
+                        <img class="feature-imgs future__reponsive__bigger" src="feature-img1.svg" alt="">
+                        <img class="feature-imgs future__reponsive__bigger" src="feature-img2.svg" alt="">
+                        <img class="feature-imgs future__reponsive__more-bigger" src="feature-img3.svg" alt="">
                     </div>
-                    <div style="text-align: center;">
+                    <div class="future__responsive-btn" style="text-align: center;">
                         <a class="primary-btn" style="color: #1B1A1A;" href="#">View all projects</a>
                     </div>
                 </div>
@@ -223,10 +225,10 @@
                 <div class="newproject__wrapper">
                         <div class="newproject-text__wrapper">
                             <p class="tiny-text__title" style="color: #645C55;">Get in touch</p>
-                            <h1 class="newproject__big__title" style="color: #1B1A1A;">Think we would be a good fit for your next project?</h1>
+                            <h1 class="newproject__big__title newproject__responsive-title" style="color: #1B1A1A;">Think we would be a good fit for your next project?</h1>
                         </div>
                         <div>
-                            <div>
+                            <div class="newproject__responsive-btn">
                                 <a class="primary-btn" style="color: #1B1A1A;" href="#">Get in touch</a>
                             </div>
                         </div>
